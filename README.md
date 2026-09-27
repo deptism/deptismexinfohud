@@ -12,4 +12,4 @@ This HUD includes:
 - More unused and legacy scripts that is apart of the "UNUSED" folder of the HUD addon.
 --------------------------------------------------------------------------
 The first two people used my HUD since it's first developments are DannyFNF & amarelufnfgamer, HUGE thanks to them as they had given me some inspiration to building this project.
-From a simple side HUD, developed into something awesome after a long time!! Thank you all whoever used my HUD for the support and motivation!
+From a simple side HUD, developed into something big and actually good!! Thank you all whoever used my HUD for their showcases. It supports and motivates me onto this project!
